@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+    --color-primary: #2F80ED;
+    --color-secondary: #8282B2;
+    --color-success: #27AE60;
+    --color-error: #EB5757;
+    --color-background: #FFFFFF;
+    --color-background-alt: #F2F2F2;
+    --color-score: #FFD700;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a2e;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+
+.phone-mockup {
+    background-color: var(--color-background);
+    border-radius: 30px;
+    max-width: 450px;
+    width: 100%;
+    min-height: 667px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    overflow-y: auto;
+   
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color-background-alt);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+}
+
+
+p, span, div {
+    font-size: 14px;
+    color: #333;
+}
