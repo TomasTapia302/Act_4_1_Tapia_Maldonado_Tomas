@@ -17,14 +17,13 @@
           <icono :name="isFavorite ? 'star' : 'star-outline'" :size="24" />
         </boton>
       </div>
-      <div class="modal-body"> <base-input type="text" placeholder="Cuéntanos tu experiencia con el tutor" /></div>
+      <div class="modal-body"> 
+        <base-input type="text" placeholder="Cuéntanos tu experiencia con el tutor" />
+      </div>
      
-
-     
-
       <div class="modal-actions">
+        <boton variant="secondary" @click="$emit('close')">borrar</boton>
         <boton  @click="$emit('close')">guardar</boton>
-        <boton variant="danger" @click="$emit('close')">cancelar</boton>
       </div>
     </div>
   </div>

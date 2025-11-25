@@ -82,8 +82,8 @@ onMounted(() => {
 .pagina-busqueda {
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
-  max-width: 375px;
+  min-height: max-content;
+  max-width: max-content;
   margin: 0 auto;
   background: white;
 }

@@ -71,7 +71,8 @@ const buttonClasses = computed(() => {
 .boton-secondary {
   background-color: var(--color-background-alt);
   color: var(--color-secondary);
-  border: 1px solid var(--color-secondary);
+ 
+    border-radius: 8px;
 }
 
 .boton-secondary:hover {
