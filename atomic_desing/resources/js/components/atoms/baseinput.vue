@@ -1,3 +1,20 @@
+<!--
+  Componente Átomo: BaseInput
+  
+  Descripción:
+  Campo de entrada de texto. 
+  
+  Props:
+  - type: por defecto 'text'.
+  - placeholder: Texto de ayuda que aparece cuando el input está vacío.
+  - modelValue: Valor enlazado del input.
+  
+  Eventos:
+  - update:modelValue: Emitido cuando el usuario escribe, actualiza el valor del padre.
+  
+  Uso:
+   <base-input type="text" placeholder="Cuéntanos tu experiencia con el tutor" />
+-->
 <template>
   <input 
     :type="type"

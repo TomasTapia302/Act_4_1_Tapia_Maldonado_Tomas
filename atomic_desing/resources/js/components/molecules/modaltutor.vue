@@ -1,3 +1,21 @@
+<!--
+  Componente Molécula: Modal de Tutor
+  
+  Descripción:
+  Ventana modal superpuesta que muestra información detallada de un tutor. Incluye overlay oscuro,
+  avatar, nombre, departamento, calificación, descripción y botones de acción. Se cierra al hacer
+  clic fuera del contenido o en el botón de cerrar.
+  
+  Props:
+  - tutor: Objeto con datos completos del tutor {name, department_name, favorite, input_description, etc.}
+  
+  Eventos:
+  - close: Emitido al cerrar el modal ,actualmente ambos botones cierran el modal.
+  
+  
+  Uso:
+  <modaltutor v-if="mostrarModal" :tutor="tutorSeleccionado" @close="mostrarModal = false" />
+-->
 <template>
   <div class="modal-overlay" @click.self="$emit('close')">
     <div class="modal-content">
@@ -40,7 +58,7 @@ defineProps({
   tutor: Object
 });
 
-const emit = defineEmits(['close', 'delete']);
+const emit = defineEmits(['close']);
 
 const isFavorite = ref(false);
 
@@ -49,7 +67,7 @@ const toggleFavorite = () => {
 };
 
 const handleDelete = () => {
-  emit('delete', tutor);
+  
   emit('close');
 };
 </script>

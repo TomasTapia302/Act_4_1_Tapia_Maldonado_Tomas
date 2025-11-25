@@ -1,3 +1,17 @@
+<!--
+  Componente Átomo: Icono
+  
+  Descripción:
+  Componente base para renderizar iconos SVG. Funciona mostrando diferentes paths SVG según el nombre del icono.
+  
+  Props:
+  - name: Nombre del icono a mostrar.
+  - size: Tamaño del icono en píxeles (por defecto 24).
+  - color: Color del icono (por defecto hereda el color del texto).
+  
+  Uso:
+  <icono name="search" :size="20" />
+-->
 <template>
   <svg 
     :width="size" 

@@ -1,3 +1,26 @@
+<!--
+  Componente Organismo: Página de Búsqueda
+  
+  Descripción:
+  Página completa de la aplicación que integra todos los componentes. Incluye header, barra de búsqueda,
+  filtro de departamentos, lista de tutores y footer. Maneja la lógica de búsqueda y filtrado,
+  obteniendo datos de la API de Laravel mediante axios.
+  
+  Funcionalidad:
+  - Carga departamentos desde /api/departments al iniciar.
+  - Carga tutores desde /api/tutors con filtros.
+  - Reacciona a cambios en búsqueda y departamentos.
+  - Maneja estado de búsqueda (searchQuery) y filtro (selectedDepartment)
+  
+  Estado:
+  - searchQuery: Texto de búsqueda
+  - selectedDepartment: Departamento seleccionado para filtrar.
+  - departments: Lista de departamentos. 
+  - tutors: Lista de tutores filtrados.
+  
+  Uso:
+  <pagina-busqueda /> (Componente raíz de la aplicación)
+-->
 <template>
       <header class="header">
       <icono name="menu"  />

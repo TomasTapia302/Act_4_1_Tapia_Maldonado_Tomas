@@ -1,3 +1,18 @@
+<!--
+  Componente Átomo: Avatar
+  
+  Descripción:
+  Muestra una imagen de perfil circular. Si no hay imagen (src).
+  
+  Props:
+  - src: URL de la imagen del avatar.
+  - alt: Texto alternativo para la imagen.
+  
+  
+  Uso:
+  <base-avatar :src="usuario.foto" :name="usuario.nombre" />
+  <base-avatar :name="'Juan Pérez'" /> 
+-->
 <template>
   <div class="base-avatar">
     <img v-if="src" :src="src" :alt="alt" />

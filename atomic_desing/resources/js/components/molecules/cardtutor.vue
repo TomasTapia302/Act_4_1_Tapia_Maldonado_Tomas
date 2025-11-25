@@ -1,3 +1,20 @@
+<!--
+  Componente Molécula: Card de Tutor
+  
+  Descripción:
+  Tarjeta que muestra información de un tutor (avatar, nombre, departamento). Incluye botón para marcar
+  como favorito y botón para ver detalles que abre un modal. Maneja estado local para favoritos y modal.
+  
+  Props:
+  - tutor: Objeto con datos del tutor {id, name, department_name}.
+  
+  Estado interno:
+  - isFavorite: Booleano que indica si está marcado como favorito solo de forma local.
+  - showModal: Booleano que controla la visibilidad del modal de detalles.
+  
+  Uso:
+  <card-tutor :tutor="{name: 'Juan Pérez', department_name: 'Matemáticas'}" />
+-->
 <template>
   <div class="card-tutor">
     <base-avatar :name="tutor.name" />

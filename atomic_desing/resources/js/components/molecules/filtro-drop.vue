@@ -1,3 +1,21 @@
+<!--
+  Componente Molécula: Filtro Dropdown
+  
+  Descripción:
+  Menú desplegable para seleccionar opciones de filtrado. Se abre/cierra al hacer clic en el header.
+  Muestra la opción seleccionada y resalta la activa.
+  
+  Props:
+  - modelValue: Valor actualmente seleccionado (para v-model)
+  - options: Array de objetos con {label: string, value: string} - opciones del dropdown
+  - placeholder: Texto cuando no hay selección - por defecto 'Seleccionar...'
+  
+  Eventos:
+  - update:modelValue: Emitido al seleccionar una opción, permite usar v-model.
+  
+  Uso:
+  <filtro-dropdown v-model="departamento" :options="[{label: 'Todos', value: ''}]" />
+-->
 <template>
   <div class="filtro-drop">
     <div class="filtro-drop__header" @click="isOpen = !isOpen">

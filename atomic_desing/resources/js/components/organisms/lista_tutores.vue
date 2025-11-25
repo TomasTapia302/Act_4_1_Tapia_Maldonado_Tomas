@@ -1,3 +1,21 @@
+<!--
+  Componente Organismo: Lista de Tutores
+  
+  Descripción:
+  Contenedor que muestra una lista vertical de tarjetas de tutores. Incluye manejo de estado vacío
+  con mensaje y scroll personalizado. Renderiza múltiples CardTutor componentes.
+  
+  Props:
+  - tutors: Array de objetos de tutores para mostrar - por defecto array vacío.
+  
+  Características:
+  - Scroll vertical con scrollbar.
+  - Mensaje cuando no hay resultados.
+  - Layout en columna con espaciado consistente.
+  
+  Uso:
+  <lista-tutores :tutors="arrayDeTutores" />
+-->
 <template>
   <div class="lista-tutores">
     <div v-if="tutors.length === 0" class="lista-tutores__empty">

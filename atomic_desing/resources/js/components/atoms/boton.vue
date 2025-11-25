@@ -1,3 +1,21 @@
+<!--
+  Componente Átomo: Botón
+  
+  Descripción:
+  Botón reutilizable con diferentes variantes visuales y tamaños. Usa slots para permitir contenido personalizado.
+  
+  Props:
+  - type: Tipo de botón HTML (button).
+  - variant: Estilo del botón (primary, secondary, icon) - por defecto 'primary'.
+  - size: Tamaño del botón (small, medium, large) - por defecto 'medium'.
+  
+  Eventos:
+  - click: Emitido cuando el usuario hace clic en el botón.
+  
+  Uso:
+  <boton variant="primary" @click="hacerAlgo">Guardar</boton>
+  <boton variant="icon"><icono name="star" /></boton>
+-->
 <template>
   <button 
     :type="type"

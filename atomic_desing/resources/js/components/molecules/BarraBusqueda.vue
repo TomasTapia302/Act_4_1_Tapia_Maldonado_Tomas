@@ -1,3 +1,20 @@
+<!--
+  Componente Molécula: Barra de Búsqueda
+  
+  Descripción:
+  Combina un input de texto (BaseInput) con un icono de búsqueda. Maneja la entrada del usuario y emite
+  los cambios al componente padre mediante v-model. El icono está posicionado absolutamente sobre el input.
+  
+  Props:
+  - modelValue: Valor actual de la búsqueda 
+  - placeholder: Texto de ayuda en el campo de búsqueda - por defecto 'Buscar...'
+  
+  Eventos:
+  - update:modelValue: Emitido cuando el usuario escribe, permite usar v-model.
+  
+  Uso:
+  <barra-busqueda v-model="textoBusqueda" placeholder="Buscar tutor..." />
+-->
 <template>
   <div class="barra-busqueda">
     <div class="barra-busqueda__input-wrapper">
